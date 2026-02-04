@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.swp
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Sensitive information (example)
+config.ini
+.env
